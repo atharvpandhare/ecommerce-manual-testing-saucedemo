@@ -2,7 +2,7 @@ SAUCEDEMO E-COMMERCE WEB APPLICATION – MANUAL TESTING
 
 PROJECT OVERVIEW
 
-This project documents manual testing of the SauceDemo e-commerce web
+This project documents manual testing of the e-commerce web
 application. It contains 43 test cases covering key user workflows,
 including authentication, product inventory, sorting, shopping cart,
 checkout, navigation, and special demo-user behaviour.
@@ -97,13 +97,6 @@ HOW TO REVIEW OR RE-RUN THE TEST CASES
     result.
 9.  Add comments or supporting evidence where relevant.
 
-REPOSITORY CONTENTS
-
-Recommended repository structure:
-
-ecommerce-manual-testing-saucedemo/ |– README.txt |–
-SauceDemo_Ecommerce_Test_Cases.xlsx |– Screenshots/ (optional execution
-evidence)
 
 PROJECT SCOPE AND LIMITATIONS
 
